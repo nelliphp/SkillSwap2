@@ -1,0 +1,178 @@
+home|Home|Главная|Ana sayfa|Башкы бет
+courses|Courses|Курсы|Kurslar|Курстар
+dashboard|My learning|Личный кабинет|Panelim|Жеке кабинет
+chat|Messages|Сообщения|Mesajlar|Билдирүүлөр
+wallet|Points|Баллы|Puanlar|Упайлар
+admin|Super admin|Супер-админ|Süper yönetici|Башкы админ
+signin|Sign in|Войти|Giriş yap|Кирүү
+signup|Sign up|Регистрация|Kayıt ol|Катталуу
+logout|Sign out|Выйти|Çıkış yap|Чыгуу
+hero|Learn. Teach. Grow.|Учись. Обучай. Развивайся.|Öğren. Öğret. Geliş.|Үйрөн. Үйрөт. Өнүк.
+intro|A community of students across Kyrgyzstan. Find a tutor, share your skills and earn points while learning together.|Сообщество студентов Кыргызстана. Находи преподавателей, делись знаниями и получай баллы за обучение других.|Kırgızistan'daki öğrencilerin topluluğu. Eğitmen bul, bilgini paylaş ve birlikte öğrenirken puan kazan.|Кыргызстандагы студенттердин коомчулугу. Мугалим тап, билимиң менен бөлүш жана упай топто.
+explore|Explore courses|Смотреть курсы|Kursları keşfet|Курстарды көрүү
+teach|Become a tutor|Стать преподавателем|Eğitmen ol|Мугалим болуу
+categories|Explore categories|Направления обучения|Kategorileri keşfet|Багыттарды көрүү
+category|Category|Категория|Kategori|Категория
+Mathematics|Mathematics|Математика|Matematik|Математика
+Programming|Programming|Программирование|Programlama|Программалоо
+Languages|Foreign languages|Иностранные языки|Yabancı diller|Чет тилдер
+SMM|SMM|SMM|SMM|SMM
+Marketing|Marketing|Маркетинг|Pazarlama|Маркетинг
+Design|Design|Дизайн|Tasarım|Дизайн
+math_desc|Calculus, algebra, statistics|Анализ, алгебра, статистика|Analiz, cebir, istatistik|Анализ, алгебра, статистика
+code_desc|Python, Java, web development|Python, Java, веб-разработка|Python, Java, web geliştirme|Python, Java, веб-иштеп чыгуу
+lang_desc|English, German, Turkish and more|Английский, немецкий, турецкий и другие|İngilizce, Almanca, Türkçe ve daha fazlası|Англис, немис, түрк жана башка тилдер
+smm_desc|Content, strategy, social media|Контент, стратегия, соцсети|İçerik, strateji, sosyal medya|Контент, стратегия, социалдык тармактар
+design_desc|Graphic design and UI/UX|Графический дизайн и UI/UX|Grafik tasarım ve UI/UX|Графикалык дизайн жана UI/UX
+featured|Recently published|Новые курсы|Yeni yayınlanan kurslar|Жаңы курстар
+how|How it works|Как это работает|Nasıl çalışır?|Кантип иштейт?
+how1|Find a course and message the tutor.|Найди курс и напиши преподавателю.|Bir kurs bul ve eğitmene mesaj gönder.|Курс таап, мугалимге жаз.
+how2|Agree on a time, then book using points or demo payment.|Договорись о времени и запишись за баллы или через демо-оплату.|Saat konusunda anlaş ve puanla veya demo ödeme ile rezervasyon yap.|Убакытты макулдашып, упай же демо-төлөм менен жазыл.
+how3|Confirm completion, earn points and leave a review.|Подтверди занятие, получи баллы за преподавание или оставь отзыв.|Dersi onayla, öğretirsen puan kazan veya yorum bırak.|Сабакты ырастап, үйрөткөндө упай ал же пикир калтыр.
+search|Search|Поиск|Ara|Издөө
+search_placeholder|Search courses or tutors|Поиск курса или преподавателя|Kurs veya eğitmen ara|Курс же мугалим издөө
+all|All categories|Все категории|Tüm kategoriler|Бардык категориялар
+reset|Reset|Сбросить|Sıfırla|Тазалоо
+available|Available courses|Доступные курсы|Mevcut kurslar|Жеткиликтүү курстар
+no_courses|No courses found.|Курсы не найдены.|Kurs bulunamadı.|Курстар табылган жок.
+view|View course|Подробнее|Kursu incele|Курсту көрүү
+online|Online|Онлайн|Çevrimiçi|Онлайн
+mins|min|мин|dk|мүн
+points|SkillCoins|SkillCoins|SkillCoins|SkillCoins
+som|KGS|сом|KGS|сом
+full_name|Full name|Имя и фамилия|Ad soyad|Аты-жөнү
+email|Email|Электронная почта|E-posta|Электрондук почта
+university|University|Университет|Üniversite|Университет
+password|Password|Пароль|Şifre|Сырсөз
+confirm_password|Confirm password|Повторите пароль|Şifreyi doğrula|Сырсөздү кайтала
+create_account|Create account|Создать аккаунт|Hesap oluştur|Аккаунт түзүү
+welcome_bonus|100 SkillCoins on registration|100 SkillCoins при регистрации|Kayıtta 100 SkillCoins|Катталганда 100 SkillCoins
+bonus_note|Use your welcome points to try a lesson.|Приветственные баллы можно потратить на занятие.|Hoş geldin puanlarını bir derste kullan.|Куттуктоо упайларын сабакка колдон.
+already|Already have an account?|Уже есть аккаунт?|Zaten hesabın var mı?|Аккаунтуң барбы?
+no_account|New to SkillSwap?|Впервые в SkillSwap?|SkillSwap'ta yeni misin?|SkillSwap'та жаңысыңбы?
+invalid|Please check the form fields.|Проверьте данные формы.|Lütfen form alanlarını kontrol edin.|Формадагы маалыматтарды текшериңиз.
+duplicate_email|Email is already registered.|Почта уже зарегистрирована.|E-posta zaten kayıtlı.|Бул почта мурун катталган.
+bad_login|Incorrect email or password, or account disabled.|Неверная почта или пароль либо аккаунт заблокирован.|E-posta veya şifre yanlış ya da hesap devre dışı.|Почта же сырсөз туура эмес же аккаунт жабылган.
+signup_ok|Registration successful. Your 100 welcome points are ready.|Регистрация успешна. 100 баллов уже на счету.|Kayıt başarılı. 100 hoş geldin puanın hazır.|Катталуу ийгиликтүү. 100 упай берилди.
+error|Something went wrong. Please try again.|Не удалось выполнить действие. Попробуйте снова.|Bir hata oluştu. Tekrar deneyin.|Ката кетти. Кайра аракет кылыңыз.
+denied|Access denied.|Доступ запрещён.|Erişim engellendi.|Кирүүгө уруксат жок.
+not_found|Record not found.|Запись не найдена.|Kayıt bulunamadı.|Жазуу табылган жок.
+saved|Changes saved.|Изменения сохранены.|Değişiklikler kaydedildi.|Өзгөртүүлөр сакталды.
+deleted|Record deleted.|Запись удалена.|Kayıt silindi.|Жазуу өчүрүлдү.
+delete_blocked|Record has related data. Hide or disable it instead.|Есть связанные записи. Скройте или заблокируйте запись.|İlişkili kayıtlar var. Gizleyin veya devre dışı bırakın.|Байланышкан жазуулар бар. Жашырыңыз же өчүрүңүз.
+welcome|Welcome|Добро пожаловать|Hoş geldin|Кош келиңиз
+my_courses|My courses|Мои курсы|Kurslarım|Менин курстарым
+my_bookings|My bookings|Мои записи|Rezervasyonlarım|Менин жазылууларым
+teaching|Teaching requests|Заявки учеников|Ders talepleri|Окуучулардын өтүнүчтөрү
+favorites|Saved courses|Избранные курсы|Kaydedilen kurslar|Сакталган курстар
+balance|Available balance|Доступный баланс|Kullanılabilir bakiye|Жеткиликтүү баланс
+history|Point history|История баллов|Puan geçmişi|Упайлар тарыхы
+empty|Nothing here yet.|Здесь пока ничего нет.|Henüz kayıt yok.|Азырынча эч нерсе жок.
+add|Add course|Добавить курс|Kurs ekle|Курс кошуу
+edit|Edit|Редактировать|Düzenle|Өзгөртүү
+delete|Delete|Удалить|Sil|Өчүрүү
+hide|Hide|Скрыть|Gizle|Жашыруу
+show|Show|Показать|Göster|Көрсөтүү
+save|Save|Сохранить|Kaydet|Сактоо
+cancel|Cancel|Отмена|İptal|Жокко чыгаруу
+title|Course title|Название курса|Kurs başlığı|Курстун аталышы
+description|Description|Описание|Açıklama|Сүрөттөмө
+level|Level|Уровень|Seviye|Деңгээл
+Beginner|Beginner|Начальный|Başlangıç|Башталгыч
+Intermediate|Intermediate|Средний|Orta|Орто
+Advanced|Advanced|Продвинутый|İleri|Жогорку
+duration|Duration (minutes)|Длительность (мин)|Süre (dakika)|Узактыгы (мүнөт)
+coin_price|Points per session|Баллы за занятие|Ders başına puan|Сабактын упайы
+cash_price|Demo price (KGS)|Демо-цена (сом)|Demo fiyat (KGS)|Демо баасы (сом)
+tutor|Tutor|Преподаватель|Eğitmen|Мугалим
+student|Student|Ученик|Öğrenci|Окуучу
+reviews|Reviews|Отзывы|Yorumlar|Пикирлер
+rating|Rating|Оценка|Puan|Баалоо
+comment|Your review|Ваш отзыв|Yorumun|Пикириңиз
+review_send|Publish review|Оставить отзыв|Yorum yayınla|Пикир калтыруу
+book|Book a lesson|Записаться на занятие|Ders rezervasyonu|Сабакка жазылуу
+book_time|Proposed date and time (Bishkek)|Дата и время (Бишкек)|Önerilen tarih ve saat (Bişkek)|Күнү жана убактысы (Бишкек)
+pay_method|Payment method|Способ оплаты|Ödeme yöntemi|Төлөм ыкмасы
+pay_coins|Pay with SkillCoins|Оплатить баллами|SkillCoins ile öde|SkillCoins менен төлө
+pay_demo|Demo payment in KGS|Демо-оплата в сомах|KGS ile demo ödeme|Сом менен демо-төлөм
+demo_notice|Educational simulation only. No real money or card data is collected.|Учебная имитация оплаты. Реальные деньги и данные карт не принимаются.|Sadece eğitim amaçlı simülasyon. Gerçek para veya kart bilgisi alınmaz.|Окуу үчүн гана имитация. Чыныгы акча же карта маалыматы алынбайт.
+reserve_note|Points are reserved when booking, transferred to the tutor after completion and returned if cancelled.|Баллы резервируются при записи, переходят преподавателю после занятия и возвращаются при отмене.|Puanlar rezervasyonda ayrılır, ders tamamlanınca eğitmene aktarılır ve iptalde iade edilir.|Упайлар жазылганда кармалып, сабак бүткөндө мугалимге берилет, жокко чыкса кайтарылат.
+insufficient|Not enough SkillCoins.|Недостаточно SkillCoins.|Yeterli SkillCoins yok.|SkillCoins жетишсиз.
+own_course|You cannot book your own course.|Нельзя записаться на собственный курс.|Kendi kursuna kayıt olamazsın.|Өз курсуңа жазыла албайсың.
+booking_ok|Booking request sent.|Заявка отправлена.|Rezervasyon talebi gönderildi.|Өтүнүч жөнөтүлдү.
+booking_exists|You already have an active booking for this course.|У вас уже есть активная запись на этот курс.|Bu kurs için aktif rezervasyonun var.|Бул курска активдүү жазылууңуз бар.
+pending|Pending|Ожидает подтверждения|Bekliyor|Күтүүдө
+confirmed|Confirmed|Подтверждено|Onaylandı|Ырасталды
+completed|Completed|Завершено|Tamamlandı|Аяктады
+cancelled|Cancelled|Отменено|İptal edildi|Жокко чыгарылды
+confirm|Accept request|Принять заявку|Talebi kabul et|Өтүнүчтү кабыл алуу
+complete|Confirm lesson completed|Подтвердить завершение занятия|Dersin tamamlandığını onayla|Сабактын аякташын ырастоо
+meeting|Meeting link (optional HTTPS)|Ссылка на занятие (необязательно, HTTPS)|Ders bağlantısı (isteğe bağlı HTTPS)|Сабактын шилтемеси (милдеттүү эмес, HTTPS)
+join|Open lesson link|Открыть ссылку на занятие|Ders bağlantısını aç|Сабактын шилтемесин ач
+message|Message tutor|Написать преподавателю|Eğitmene mesaj gönder|Мугалимге жазуу
+send|Send|Отправить|Gönder|Жөнөтүү
+write_message|Write a message…|Напишите сообщение…|Mesaj yaz…|Билдирүү жазыңыз…
+conversations|Conversations|Диалоги|Sohbetler|Маектер
+chat_hint|Choose a conversation or message a tutor from a course.|Выберите диалог или напишите преподавателю из карточки курса.|Bir sohbet seç veya kurs üzerinden eğitmene yaz.|Маекти тандаңыз же курстан мугалимге жазыңыз.
+refresh|Refresh|Обновить|Yenile|Жаңыртуу
+profile|My profile|Мой профиль|Profilim|Менин профилим
+bio|About me|О себе|Hakkımda|Өзүм жөнүндө
+favorite|Save course|В избранное|Kursu kaydet|Курсту сактоо
+unfavorite|Remove from saved|Убрать из избранного|Kaydedilenlerden çıkar|Сакталгандан алып салуу
+users|Users|Пользователи|Kullanıcılar|Колдонуучулар
+bookings|Bookings|Записи|Rezervasyonlar|Жазылуулар
+activity|Admin activity|Действия администратора|Yönetici işlemleri|Админ аракеттери
+status|Status|Статус|Durum|Абалы
+active|Active|Активен|Aktif|Активдүү
+disabled|Disabled|Заблокирован|Devre dışı|Бөгөттөлгөн
+disable|Disable|Заблокировать|Devre dışı bırak|Бөгөттөө
+enable|Enable|Разблокировать|Etkinleştir|Бөгөттөн чыгаруу
+adjust|Adjust points (+/-)|Изменить баллы (+/-)|Puan ayarla (+/-)|Упайды өзгөртүү (+/-)
+apply|Apply|Применить|Uygula|Колдонуу
+admin_hint|Manage users, courses, categories, bookings and public reviews. Actions are logged.|Управляйте пользователями, курсами, категориями, записями и отзывами. Действия записываются в журнал.|Kullanıcıları, kursları, kategorileri, rezervasyonları ve yorumları yönet. İşlemler kaydedilir.|Колдонуучуларды, курстарды, категорияларды, жазылууларды жана пикирлерди башкарыңыз. Аракеттер журналга жазылат.
+name|Name|Название|Ad|Аталышы
+add_category|Add category|Добавить категорию|Kategori ekle|Категория кошуу
+sure|Confirm this action?|Подтвердить действие?|Bu işlemi onaylıyor musun?|Бул аракетти ырастайсызбы?
+date|Date|Дата|Tarih|Күнү
+amount|Amount|Сумма|Tutar|Сумма
+action|Action|Действие|İşlem|Аракет
+Welcome bonus|Welcome bonus|Приветственный бонус|Hoş geldin bonusu|Куттуктоо бонусу
+Booking reserved|Booking reserved|Баллы зарезервированы|Rezervasyon puanları ayrıldı|Упайлар кармалды
+Booking refund|Booking refund|Возврат баллов|Rezervasyon iadesi|Упайлар кайтарылды
+Teaching reward|Teaching reward|Оплата преподавателю|Eğitmen ödülü|Мугалимге сыйлык
+Admin adjustment|Admin adjustment|Корректировка админом|Yönetici düzeltmesi|Админ түзөтүүсү
+contact|Contact|Связаться|İletişim|Байланыш
+demo|Demo payment|Демо-оплата|Demo ödeme|Демо-төлөм
+review_once|Review already submitted.|Отзыв уже отправлен.|Yorum zaten gönderildi.|Пикир жөнөтүлгөн.
+legacy|Previous version|Предыдущая версия|Önceki sürüm|Мурунку версия
+find_people|Find students|Найти студентов|Öğrenci bul|Студенттерди табуу
+reserved|Reserved|Зарезервировано|Ayrıldı|Кармалды
+demo_paid|Demo paid|Демо оплачено|Demo ödendi|Демо төлөндү
+settled|Settled|Завершено|Tamamlandı|Аяктады
+refunded|Refunded|Возвращено|İade edildi|Кайтарылды
+role|Role|Роль|Rol|Роль
+teacher|Teacher|Преподаватель|Öğretmen|Мугалим
+teacher_has_courses|This teacher owns courses. Hide their account or remove unused courses first.|У преподавателя есть курсы. Заблокируйте аккаунт или сначала удалите неиспользуемые курсы.|Eğitmenin kursları var. Önce hesabı devre dışı bırakın veya kullanılmayan kursları silin.|Мугалимдин курстары бар. Аккаунтту бөгөттөңүз же колдонулбаган курстарды өчүрүңүз.
+cancel_before_delete|Cancel the student's active bookings before deleting.|Сначала отмените активные записи ученика.|Önce öğrencinin aktif rezervasyonlarını iptal edin.|Адегенде окуучунун активдүү жазылууларын жокко чыгарыңыз.
+delete_user_confirm|Delete account, all bookings, reviews, messages and point history? This cannot be undone.|Удалить аккаунт, все записи, отзывы, сообщения и историю баллов? Это действие необратимо.|Hesap, tüm rezervasyonlar, yorumlar, mesajlar ve puan geçmişi silinsin mi? Bu işlem geri alınamaz.|Аккаунт, бардык жазылуулар, пикирлер, билдирүүлөр жана упай тарыхы өчүрүлсүнбү? Бул аракет кайтарылбайт.
+group_slots|Join an existing group time|Присоединиться к групповому времени|Mevcut grup saatine katıl|Топтук убакытка кошулуу
+group_full|This group is full (5 students). Choose another time.|В группе уже 5 учеников. Выберите другое время.|Grup dolu (5 öğrenci). Başka saat seçin.|Топ толду (5 окуучу). Башка убакыт тандаңыз.
+confirm_payment|Confirm that you understand this is a demo payment.|Подтвердите демонстрационную оплату.|Demo ödemeyi onaylayın.|Демо төлөмдү ырастаңыз.
+confirm_demo|Confirm demo payment (no actual charge)|Подтверждаю демо-оплату без списания денег|Demo ödemeyi onaylıyorum (gerçek ödeme yok)|Демо төлөмдү ырастайм (акча алынбайт)
+pay_book|Confirm payment and book|Подтвердить оплату и записаться|Ödemeyi onayla ve rezervasyon yap|Төлөмдү ырастап жазылуу
+receipt|Demo receipt|Демо-квитанция|Demo makbuz|Демо дүмүрчөк
+start_video|Open video classroom|Открыть видеокласс|Video sınıfını aç|Видео классты ач
+join_video|Join video lesson|Войти на видеозанятие|Video derse katıl|Видео сабакка кир
+video_class|Video classroom|Видеокласс|Video sınıfı|Видео класс
+video_join|Join room|Войти в комнату|Odaya katıl|Бөлмөгө кирүү
+video_leave|Leave room|Покинуть комнату|Odadan ayrıl|Бөлмөдөн чыгуу
+video_camera|Camera|Камера|Kamera|Камера
+video_mic|Microphone|Микрофон|Mikrofon|Микрофон
+video_screen|Share screen|Поделиться экраном|Ekranı paylaş|Экранды бөлүшүү
+video_stop_screen|Stop sharing|Остановить показ|Paylaşımı durdur|Бөлүшүүнү токтотуу
+video_wait|Waiting for participants…|Ожидание участников…|Katılımcılar bekleniyor…|Катышуучулар күтүлүүдө…
+video_hint|Up to 6 people. Allow camera and microphone when prompted. For local testing use separate browser profiles on the same computer.|До 6 участников. Разрешите камеру и микрофон. Для локальной проверки используйте отдельные профили браузера на одном компьютере.|En fazla 6 kişi. Kamera ve mikrofon izni verin. Yerel test için aynı bilgisayarda farklı tarayıcı profilleri kullanın.|6 катышуучуга чейин. Камерага жана микрофонго уруксат бериңиз. Жергиликтүү текшерүү үчүн бир компьютерде башка браузер профилдерин колдонуңуз.
+video_local|You|Вы|Siz|Сиз
+video_connected|In room|В комнате|Odada|Бөлмөдө
+video_error|Connection or media error. Check permissions and use localhost or HTTPS.|Ошибка соединения или доступа к устройствам. Проверьте разрешения и используйте localhost или HTTPS.|Bağlantı veya cihaz hatası. İzinleri kontrol edin ve localhost veya HTTPS kullanın.|Туташуу же түзмөк катасы. Уруксаттарды текшерип, localhost же HTTPS колдонуңуз.
+print_receipt|Print receipt|Распечатать квитанцию|Makbuzu yazdır|Дүмүрчөктү басып чыгаруу
